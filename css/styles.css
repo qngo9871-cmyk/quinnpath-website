@@ -435,6 +435,7 @@ p:last-child { margin-bottom: 0; }
   border: 1px solid var(--border-gold);
   transition: var(--transition);
 }
+.book-card__cta + .book-card__cta { margin-top: 0.5rem; }
 .book-card__cta:hover {
   background: var(--gold);
   color: #0d0d0d;
